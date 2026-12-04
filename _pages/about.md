@@ -23,7 +23,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Hi, my name is Siddharth. I am a Responsible AI researcher, primarily interested in evaluating human-facing AI platforms that are deployed across geographies, cultures, and demographics. I intend to understand (1) how well these systems perform for such users, (2) if and where they go wrong, and (3) how we can address these concerns in an ecologically valid manner.
+Hi, my name is Siddharth. I am a Postdoctoral Associate at Cornell University, primarily interested in evaluating human-facing AI platforms that are deployed across geographies, cultures, and demographics. I intend to understand (1) how well these systems perform for such users, (2) if and where they go wrong, and (3) how we can address these concerns in an ecologically valid manner.
 
 I completed my PhD from the Dept. of [CSE](https://cse.iitkgp.ac.in/), [IIT Kharagpur](https://www.iitkgp.ac.in/). I was part of the [CNeRG](https://cnerg-iitkgp.github.io/) Lab, working on multiple aspects of Responsible AI, including auditing human-facing AI platforms such as Face Recognition Systems and e-commerce platforms to identify and mitigate biases against socially salient groups using low-resource, data-centric methods.
 

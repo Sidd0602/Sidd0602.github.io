@@ -1,6 +1,6 @@
 cv:
   name: Siddharth D Jaiswal
-  label: Responsible AI Researcher
+  label: Postdoctoral Associate, Cornell University
   # email: siddsjaiswal@gmail.com
   location: India
   image: ""
@@ -59,6 +59,12 @@ cv:
         #   - Description 2.
 
     Experience:
+      - company: Cornell University
+        position: Postdoctoral Associate
+        location: Ithaca, NY, USA
+        start_date: 2026
+        end_date: current
+        
       - company: Microsoft Research India
         position: Visiting Researcher
         location: Bengaluru, India
