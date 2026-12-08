@@ -17,7 +17,7 @@ More recently, my work has turned towards AI in healthcare and wellbeing: evalua
 - Prof. [Animesh Mukherjee](https://cse.iitkgp.ac.in/~animeshm/) (IIT Kharagpur, India)
 - Prof. [Saptarshi Ghosh](https://sites.google.com/site/saptarshighosh/) (IIT Kharagpur, India)
 - Prof. [Sandipan Sikdar](https://sites.google.com/view/sandipanscssh/) (L3S Research Centre, LUH, Germany)
-- Dr. [Sunayana Sitaram](https://www.microsoft.com/en-us/research/people/susitara/) (Microsoft Research India)
+- Prof. [Sunayana Sitaram](https://sunayanasitaram.github.io/) (IISc Bengaluru, India)
 - Dr. [Mohit Jain](https://mohitjaindr.github.io/) (Microsoft Research India)
 - Prof. [Abeba Birhane](https://aial.ie/people/) (AI Accountability Lab, Trinity College, Dublin, Ireland)
 - Dr. [Abhisek Dash](https://sites.google.com/site/abhisek0193/) (MPI-SWS, Germany)
